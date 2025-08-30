@@ -49,7 +49,7 @@ public class StudentServlet extends HttpServlet {
         } else if ("delete".equals(action)) {
             deleteStudent(request, response);
         } else {
-            // Default to view if action is not recognized
+
             viewStudents(request, response);
         }
     }
