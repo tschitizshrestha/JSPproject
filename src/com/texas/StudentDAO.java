@@ -59,7 +59,6 @@ public class StudentDAO {
         }
     }
 
-    // Get all students
     public List<Student> getAllStudents() {
         List<Student> students = new ArrayList<>();
         String query = "SELECT * FROM students";
