@@ -54,7 +54,7 @@ public class StudentServlet extends HttpServlet {
         }
     }
 
-    // Insert Student
+
     private void insertStudent(HttpServletRequest request, HttpServletResponse response) {
         String rollNo = request.getParameter("roll_no");
         String name = request.getParameter("name");
