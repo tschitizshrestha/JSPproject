@@ -43,7 +43,7 @@ public class Student {
         return program;
     }
 
-    public void setProgram(String program) {
-        this.program = (program);
+    public void setProgram(String programs) {
+        this.program = (programs);
     }
 }
